@@ -61,3 +61,9 @@ curl http://localhost:8000/api/v1/tenders \
    isolation layer once the tenant-scoped tables beyond `company_users`
    exist (documents, proposals, etc.).
 5. Scaffold `apps/web` (Next.js) against these endpoints.
+
+## Enterprise documentation map
+
+This repository now includes a root-level enterprise documentation set that captures the long-term TenderOS product, architecture, AI, workflow, security, operations, and engineering direction. Start with `PROJECT.md`, `ARCHITECTURE.md`, `DDD_ARCHITECTURE.md`, `DOMAIN_MODEL.md`, `REQUIREMENTS.md`, `WORKFLOW.md`, `FORM_BUILDER.md`, `TEMPLATE_ENGINE.md`, `RULE_ENGINE.md`, `PLUGIN_SDK.md`, `ENTERPRISE_ENGINES.md`, and `AI.md` when planning new production modules.
+
+The `.codex/` directory mirrors the same direction as lightweight agent guidance for coding, architecture, database, security, API, UI, testing, AI, prompting, and review work.
