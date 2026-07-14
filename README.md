@@ -64,6 +64,6 @@ curl http://localhost:8000/api/v1/tenders \
 
 ## Enterprise documentation map
 
-This repository now includes a root-level enterprise documentation set that captures the long-term TenderOS product, architecture, AI, workflow, security, operations, and engineering direction. Start with `PROJECT.md`, `ARCHITECTURE.md`, `DDD_ARCHITECTURE.md`, `DOMAIN_MODEL.md`, `DATABASE_ARCHITECTURE.md`, `DATABASE.md`, `ERD.md`, `prisma/schema.prisma`, `REQUIREMENTS.md`, `WORKFLOW.md`, `FORM_BUILDER.md`, `TEMPLATE_ENGINE.md`, `RULE_ENGINE.md`, `PLUGIN_SDK.md`, `ENTERPRISE_ENGINES.md`, and `AI.md` when planning new production modules.
+This repository now includes a root-level enterprise documentation set that captures the long-term TenderOS product, architecture, AI, workflow, security, operations, and engineering direction. Start with `PROJECT.md`, `ARCHITECTURE.md`, `DDD_ARCHITECTURE.md`, `DOMAIN_MODEL.md`, `DATABASE_ARCHITECTURE.md`, `DATABASE.md`, `ERD.md`, `prisma/schema.prisma`, `REQUIREMENTS.md`, `API.md`, `REST_API_SPECIFICATION.md`, `OPENAPI.md`, `openapi/tenderos.v1.json`, `WORKFLOW.md`, `FORM_BUILDER.md`, `TEMPLATE_ENGINE.md`, `RULE_ENGINE.md`, `PLUGIN_SDK.md`, `ENTERPRISE_ENGINES.md`, and `AI.md` when planning new production modules.
 
 The `.codex/` directory mirrors the same direction as lightweight agent guidance for coding, architecture, database, security, API, UI, testing, AI, prompting, and review work.
